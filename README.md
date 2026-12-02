@@ -1,8 +1,6 @@
 # XARNN® — Built Different. Born Different.
 
-A responsive editorial ecommerce storefront for XARNN, built with Next.js.
-
-## Development
+Responsive XARNN ecommerce storefront adapted for modern fashion retail in Ghana.
 
 ```bash
 npm install
